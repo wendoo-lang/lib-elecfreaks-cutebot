@@ -1,6 +1,6 @@
 {
   "name": "Cutebot",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "identity": "mindcraft-lang/lib-microbit-cutebot",
   "description": "ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbitrator with drive, turn, pivot, stop, and continuous steer tiles, plus the two-side line-tracking sensor.",
   "extensions": {
