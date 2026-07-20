@@ -4,7 +4,7 @@
   "identity": "mindcraft-lang/lib-microbit-cutebot",
   "description": "ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbitrator with drive, turn, pivot, stop, and continuous steer tiles, plus the two-side line-tracking sensor.",
   "extensions": {
-    "mindcraft-lang/lib-codal-position": "embedded:mindcraft-lang/lib-codal-position"
+    "mindcraft-lang/lib-codal-position": "gh:mindcraft-lang/lib-codal-position@0.1.4"
   },
   "files": [
     "movement.ts",
@@ -15,11 +15,36 @@
     "steer.ts",
     "line-sensor.ts",
     "line-left.ts",
-    "line-right.ts"
+    "line-right.ts",
+    "docs/drive.md",
+    "docs/turn.md",
+    "docs/pivot.md",
+    "docs/stop.md",
+    "docs/steer.md",
+    "docs/line-left.md",
+    "docs/line-right.md",
+    "icons/drive.svg",
+    "icons/turn.svg",
+    "icons/pivot.svg",
+    "icons/stop.svg",
+    "icons/steer.svg",
+    "icons/line-left.svg",
+    "icons/line-right.svg"
   ],
   "targets": {
-    "mindcraft-lang/microbit-v2": {
-      "packageVersion": "^0.2.0"
+    "mindcraft-lang/trg-microbit-v2": {
+      "packageVersion": "^0.9.1"
+    }
+  },
+  "app": {
+    "@mindcraft-lang/microbit-sim": {
+      "brainOrder": [],
+      "simulator": {
+        "order": [
+          "4c80fdaf-c227-4478-9d8a-f6783f3de6fc"
+        ],
+        "flash": {}
+      }
     }
   }
 }
