@@ -5,11 +5,11 @@ ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbi
 Add this library to a project's dependencies:
 
 ```
-gh:mindcraft-lang/lib-microbit-cutebot@0.2.0
+gh:wendoo-lang/lib-elecfreaks-cutebot@0.2.2
 ```
 
 Then import from it:
 
 ```ts
-import { } from "@lib/mindcraft-lang/lib-microbit-cutebot";
+import { } from "@lib/wendoo-lang/lib-elecfreaks-cutebot";
 ```
