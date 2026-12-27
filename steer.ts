@@ -15,8 +15,8 @@ export default Actuator({
   icon: "./icons/steer.svg",
   docs: "./docs/steer.md",
   args: [param("position", { type: Position, anonymous: true })],
-  onExecute(ctx: Context, args: { position: Position }): void {
-    Movement.drive(args.position.y);
-    Movement.turn(args.position.x);
+  onExecute(ctx: Context, args: { position: Position | undefined }): void {
+    Movement.drive(args.position!.y);
+    Movement.turn(args.position!.x);
   },
 });
