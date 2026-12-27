@@ -5,7 +5,7 @@ ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbi
 Add this library to a project's dependencies:
 
 ```
-gh:wendoo-lang/lib-elecfreaks-cutebot@0.2.2
+gh:wendoo-lang/lib-elecfreaks-cutebot@0.3.2
 ```
 
 Then import from it:
