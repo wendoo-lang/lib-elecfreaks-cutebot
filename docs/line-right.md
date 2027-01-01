@@ -12,6 +12,20 @@ Returns true while the right line sensor, under the front of the Cutebot, is ove
     {
       "version": 1,
       "when": [
+        "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.aUEHmYVTGTY0ko0f",
+        "tile.op->and",
+        "${tileId}"
+      ],
+      "do": [
+        "tile.actuator->wendoo-lang/lib-elecfreaks-cutebot:user.actuator.zClgsu5drwdekq7r"
+      ],
+      "children": [],
+      "comment": "While both sensors are over the line, drives straight."
+    },
+    {
+      "version": 1,
+      "trigger": "otherwise",
+      "when": [
         "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.aUEHmYVTGTY0ko0f"
       ],
       "do": [
@@ -19,10 +33,11 @@ Returns true while the right line sensor, under the front of the Cutebot, is ove
         "tile.modifier->modifier.direction.left"
       ],
       "children": [],
-      "comment": "While the left sensor is over the line, turns left."
+      "comment": "While only the left one is, turns left."
     },
     {
       "version": 1,
+      "trigger": "otherwise",
       "when": [
         "${tileId}"
       ],
@@ -31,7 +46,7 @@ Returns true while the right line sensor, under the front of the Cutebot, is ove
         "tile.modifier->modifier.direction.right"
       ],
       "children": [],
-      "comment": "While the right one is, turns right. Together, the two rules follow a line."
+      "comment": "While only the right one is, turns right."
     }
   ],
   "catalog": []

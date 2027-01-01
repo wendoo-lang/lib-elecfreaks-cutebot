@@ -12,6 +12,20 @@ Turns the Cutebot right or left while moving forward, in a curve. It turns while
     {
       "version": 1,
       "when": [
+        "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.aUEHmYVTGTY0ko0f",
+        "tile.op->and",
+        "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.O589P92kylCpz3tv"
+      ],
+      "do": [
+        "tile.actuator->wendoo-lang/lib-elecfreaks-cutebot:user.actuator.zClgsu5drwdekq7r"
+      ],
+      "children": [],
+      "comment": "While both sensors are over the line, drives straight."
+    },
+    {
+      "version": 1,
+      "trigger": "otherwise",
+      "when": [
         "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.aUEHmYVTGTY0ko0f"
       ],
       "do": [
@@ -19,10 +33,11 @@ Turns the Cutebot right or left while moving forward, in a curve. It turns while
         "tile.modifier->modifier.direction.left"
       ],
       "children": [],
-      "comment": "While the left sensor is over the line, turns left."
+      "comment": "While only the left one is, turns left."
     },
     {
       "version": 1,
+      "trigger": "otherwise",
       "when": [
         "tile.sensor->wendoo-lang/lib-elecfreaks-cutebot:user.sensor.O589P92kylCpz3tv"
       ],
@@ -31,7 +46,7 @@ Turns the Cutebot right or left while moving forward, in a curve. It turns while
         "tile.modifier->modifier.direction.right"
       ],
       "children": [],
-      "comment": "While the right one is, turns right. Together, the two rules follow a line."
+      "comment": "While only the right one is, turns right."
     }
   ],
   "catalog": []
@@ -53,7 +68,6 @@ All of them are optional. Without any, the robot turns right at half speed.
 
 - One wheel drives while the other stays still.
 - For a wider curve, fire `tile:tile.actuator->wendoo-lang/lib-elecfreaks-cutebot:user.actuator.zClgsu5drwdekq7r` on the same frame. To turn without moving forward, use `tile:tile.actuator->wendoo-lang/lib-elecfreaks-cutebot:user.actuator.UnyIyxxcQ7EPnbAQ`.
-- A left and a right turn on the same frame combine into driving straight.
 
 ## See Also
 

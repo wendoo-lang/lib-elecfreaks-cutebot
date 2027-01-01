@@ -4,7 +4,7 @@
 
 # Cutebot Drive
 
-Drives the Cutebot forward or backward, or wherever a gamepad stick points. The robot moves while the rule keeps firing.
+Drives the Cutebot forward or backward, or uses the position of a gamepad stick to control its speed and steering. The robot moves while the rule keeps firing.
 
 ```brain
 {
@@ -52,7 +52,7 @@ Drives the Cutebot forward or backward, or wherever a gamepad stick points. The 
         "${tileId}"
       ],
       "children": [],
-      "comment": "When a gamepad sends its stick position, drives where the stick points."
+      "comment": "When a stick position arrives from a gamepad, sets the speed and steering from it."
     }
   ],
   "catalog": []
@@ -74,16 +74,16 @@ All of them are optional. Without any, the robot drives forward at half speed.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| (anonymous) | `Position` | Where to drive. Up and down are forward and backward, left and right turn, and further from the center is faster. Optional, defaults to the position from the **WHEN** side, if there is one. |
+| (anonymous) | `Position` | Sets the speed and steering. Its `y` drives forward or backward and its `x` turns right or left, each from -100 to 100. Optional, defaults to the position from the **WHEN** side, if there is one. |
 
 ## Driving with a Gamepad
 
-The gamepad is a second micro:bit, with the Yahboom Gamepad library. It needs a rule that sends **stick position** with `tile:tile.actuator->microbit-v2.radio-send`. Both micro:bits need the same radio group.
+The gamepad is a second micro:bit, with the Yahboom Gamepad library. It needs a rule that sends **stick** with `tile:tile.actuator->microbit-v2.radio-send`. Both micro:bits need the same radio group.
 
 ## Good to Know
 
 - Movements that fire on the same frame are combined. Drive together with `tile:tile.actuator->wendoo-lang/lib-elecfreaks-cutebot:user.actuator.YyDmW7SHlAHCNJIU` makes a wide curve.
-- With two or three `tile:tile.modifier->modifier.speed.slowly`, the motors may be too weak to move the robot.
+- With two or three `tile:tile.modifier->modifier.speed.slowly`, the motors may not get enough power to move the robot.
 
 ## See Also
 

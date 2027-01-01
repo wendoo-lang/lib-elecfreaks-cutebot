@@ -4,7 +4,7 @@
 
 # Cutebot Stop
 
-Stops the Cutebot at once, whatever other rules tell it to do. The robot stays still while the rule keeps firing.
+Stops the Cutebot immediately, overriding every other movement tile. The robot stays still while the rule keeps firing.
 
 ```brain
 {
@@ -36,8 +36,8 @@ Stops the Cutebot at once, whatever other rules tell it to do. The robot stays s
 
 ## Good to Know
 
-- Most brains do not need it. The robot stops by itself when no rule moves it.
-- The order of the rules does not matter. Stop wins even when it comes first.
+- Most brains do not need it. The robot stops by itself when no movement rule fires.
+- The order of the rules does not matter. Stop takes priority even when it comes first.
 - When its rule no longer fires, the other rules move the robot again.
 
 ## See Also
