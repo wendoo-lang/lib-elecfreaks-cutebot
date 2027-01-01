@@ -12,7 +12,7 @@
         </filter>
     </defs>
     <g filter="url(#halo)">
-        <rect x="5" y="47.5" width="54" height="11" rx="1.5" fill="#1a1a1a"/>
+        <rect x="5" y="47.5" width="54" height="11" rx="1.5" fill="#525a66"/>
         <path d="M32 32L42 42H36V53H28V42H22Z" fill="#f2c94c" stroke="#393939" stroke-width="3" stroke-linejoin="round"/>
         <circle cx="32" cy="17" r="13" fill="#ffffff"/>
         <circle cx="32" cy="17" r="9" fill="#525a66" stroke="#262b33" stroke-width="2.4"/>
