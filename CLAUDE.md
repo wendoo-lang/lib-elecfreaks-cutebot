@@ -11,7 +11,7 @@ full files, not summaries of them, before your first edit:
 ## What this repo is
 
 lib-elecfreaks-cutebot: a published Wendoo library, the ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a
-shared movement arbitrator with drive, turn, pivot, stop, and steer
+shared movement arbitrator with drive, turn, pivot, and stop
 tiles, plus the two-side line-tracking sensor.
 Its identity is the coordinate `wendoo-lang/lib-elecfreaks-cutebot`; consuming
 applications approve it through their catalogs and install it at

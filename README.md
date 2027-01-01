@@ -1,6 +1,6 @@
 # Cutebot
 
-ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbitrator with drive, turn, pivot, stop, and continuous steer tiles, plus the two-side line-tracking sensor.
+ELECFREAKS Cutebot chassis driver for the micro:bit (v2): a shared movement arbitrator with drive, turn, pivot, and stop tiles, plus the two-side line-tracking sensor.
 
 Add this library to a project's dependencies:
 
