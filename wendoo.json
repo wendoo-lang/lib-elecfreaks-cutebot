@@ -29,7 +29,16 @@
     "icons/stop.svg",
     "icons/steer.svg",
     "icons/line-left.svg",
-    "icons/line-right.svg"
+    "icons/line-right.svg",
+    "icons/slowly.svg",
+    "icons/quickly.svg",
+    "icons/forward.svg",
+    "icons/backward.svg",
+    "icons/left.svg",
+    "icons/right.svg",
+    "icons/line-found.svg",
+    "icons/line-lost.svg",
+    "icons/line-on.svg"
   ],
   "targets": {
     "wendoo-lang/trg-microbit-v2": {
